@@ -1,3 +1,8 @@
+> [!WARNING]  
+> This is an archive of the AOS code from my time as an owner. As of right now, there are [no upstream changes](https://github.com/administer-org/aos) published despite some having been made. It primarily exists so if you would like to publish an Administer-2.2.0 era panel you can have functioning AOS. A database dump of the apps database [has been published](./APPS_ARCHIVE.py) too for restoring, the other databases remain confidential due to sensitive or personal information.
+>
+> For the rest of my notes on what happened or why these exist, please visit [the Administer repository.](https://github.com/pyxfluff/administer)
+
 <div align = "center">
 <img src="https://github.com/administer-org/administer/raw/main/.readme/Administer-Text.png?raw=true" width="512">
 
